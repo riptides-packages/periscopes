@@ -3,6 +3,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Periscopes 0.0.15</title>
+      <pubDate>Wed, 09 Dec 2026 13:16:04 GMT</pubDate>
+      <sparkle:version>1599</sparkle:version>
+      <sparkle:shortVersionString>0.0.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/riptides-packages/periscopes/releases/download/v0.0.15/periscopes-desktop.dmg" sparkle:version="1599" sparkle:shortVersionString="0.0.15" length="6556876" type="application/octet-stream" sparkle:edSignature="HLRlka501XMj3uCGJXlNHpSTYLMMUC4eLiUDAn43BUGtbig0Eud+g5qfNIV/7vH8osbjNayKIIOCTpO5f5HkBA=="></enclosure>
+    </item>
+    <item>
       <title>Periscopes 0.0.14</title>
       <pubDate>Mon, 07 Dec 2026 13:13:56 GMT</pubDate>
       <sparkle:version>1499</sparkle:version>
@@ -193,6 +201,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <language>en</language>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 9iGPx6mhRYrU1n67EjPxNva5mwaDYYaF5uQ61C1rA40+qXfHvuWCzTUZMyD32U5DZo3QsqicuTINbpD86zt2Bw==
-length: 15406
+edSignature: 2UjiDEyrSbwPS4T64/YOeHBRo4xGBz6RxTPRh3+u3OGYkapYhdTRiVM7ARzD/SS90e6nd57c+ro/D/IHBSZNAw==
+length: 16063
 -->
